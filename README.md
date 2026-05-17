@@ -6,23 +6,7 @@
 <title>国際ビジネス翻訳社</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
 
-<style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
-  font-family:'Noto Sans JP',sans-serif;
-  background:#f8fafc;
-  color:#1c1c1c;
-  line-height:1.8;
-}
 
-/* ================= HEADER ================= */
-header{
-  position:fixed;
-  top:0;
-  width:100%;
-  background:#ffffff;
-  box-shadow:0 4px 20px rgba(0,0,0,0.05);
-  z-index:1000;
 }
 .nav{
   display:flex;
